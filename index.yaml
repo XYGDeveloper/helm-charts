@@ -1,0 +1,28 @@
+apiVersion: v1
+entries:
+  nginx-dev:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-05T14:51:10.2723211+08:00"
+    description: A Helm chart for nginx
+    digest: 77f2402feed19179dc80ace45493e568e27947e377133222be4b081458b7331d
+    maintainers:
+    - email: 15243228311@163.com
+      name: xiyg
+    name: nginx-dev
+    type: application
+    urls:
+    - nginx-dev-0.1.0.tgz
+    version: 0.1.0
+  simple-crd-demo:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-01-05T14:51:10.3075261+08:00"
+    description: A simple Helm chart demonstrating CRD installation
+    digest: caabc33626c0fc2d456a62cf7e84c36f4c01d1b5a76ee99fd5c083af53c33f05
+    name: simple-crd-demo
+    type: application
+    urls:
+    - simple-crd-demo-0.0.1.tgz
+    version: 0.0.1
+generated: "2026-01-05T14:51:10.2556177+08:00"
